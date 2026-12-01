@@ -1,1 +1,1 @@
-AndroidManifest.xml, ActionsActivity, ClonerMainActivity, ClonerWorkActivity, SystemAppsActivity.
+AndroidManifest.xml, ActionsActivity, ClonerMainActivity, ClonerWorkActivity, SystemAppsActivity, ScreenShot number 2.
